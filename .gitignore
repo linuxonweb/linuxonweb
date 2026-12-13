@@ -2,3 +2,14 @@
 /diary.md
 /web/desktop/latest-build/
 /web/linux/precompile/
+
+# Local-only: caches, credentials, scratch, build outputs (2026-12-13)
+__pycache__/
+/root@*/
+/.wrangler/
+/.claude/
+/.tmp-*
+/out/
+/web/desktop/ab-*
+/web/linux/*.backup-*
+/web/linux/packages/v1/candidates/
